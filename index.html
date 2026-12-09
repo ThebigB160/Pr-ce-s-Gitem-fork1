@@ -1,5 +1,11 @@
 <h1>Práce s Gitem</h1>
 
+<h2>1. Základní nastavení</h2>
+<h2>2. Základní repozitáře a commity</h2>
+### `git config`
+Nastaví uživatelské jméno a e-mail, které se připojují ke všem commitům. Nastavení je potřeba provést před první prací s Gitem.
+=======
+
 skibidi toilet
 
 //todo: doplnit přístí týden...
@@ -9,15 +15,32 @@ skibidi toilet
 
 Inicializuje repozitář: řekne Gitu, aby začal sledovat projekt. Vytvoří skrytou složku `.git`, do které Git ukládá informace o změnách a verzích. Nezáleží na tom, zda je složka prázdná, nebo už obsahuje soubory.
 
+
 Syntaxe:
 
 ```bash
+
+git config --global user.name "Vaše Jméno"
+git config --global user.email "vasemail@example.com"
+=======
 git init
+
 ```
 
 Příklad:
 
 ```bash
+
+git config --global user.name "Jan Novák"
+git config --global user.email "jan.novak@example.com"
+```
+
+Upozornění: přepínač `--global` nastaví hodnoty pro všechny repozitáře daného uživatele v počítači.
+
+### `git config --global init.defaultBranch`
+
+Nastaví výchozí název větve u nově inicializovaných repozitářů. Git při `git init` může vypsat hint o výchozí větvi (`master`); hint lze ignorovat.
+=======
 git init
 ```
 
@@ -78,4 +101,5 @@ Git nemá grafické rozhraní, ovládá se příkazy v terminálu. Vývojová pr
 
 <h2>1. Základní nastavení</h2>
 <h2>2. Základní repozitáře a commity</h2>
+
 
